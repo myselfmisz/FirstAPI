@@ -1,0 +1,43 @@
+﻿<Properties StartupConfiguration="{1B8F6AF9-EE10-4AB8-881B-A8EF547F502F}|Default">
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.ItemProperties.ASPCoreWebAPICRUD PreferredExecutionTarget="/System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app" />
+  <MultiItemStartupConfigurations />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.Workbench ActiveDocument="ASPCoreWebAPICRUD/Controllers/StudentAPIController.cs">
+    <Files>
+      <File FileName="ASPCoreWebAPICRUD/Models/Student.cs" Line="1" Column="1" IsPinned="True" />
+      <File FileName="ASPCoreWebAPICRUD/appsettings.json" Line="9" Column="58" IsPinned="True" />
+      <File FileName="ASPCoreWebAPICRUD/Controllers/StudentAPIController.cs" Line="22" Column="10" />
+      <File FileName="ASPCoreWebAPICRUD/Program.cs" />
+      <File FileName="ASPCoreWebAPICRUD/appsettings.Development.json" />
+      <File FileName="ASPCoreWebAPICRUD/Properties/launchSettings.json" />
+      <File FileName="ASPCoreWebAPICRUD/Models/MyDbCon.cs" />
+      <File FileName="ASPCoreWebAPICRUD/Models/Person.cs" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="ASPCoreWebAPICRUD" expanded="True">
+            <Node name="ASPCoreWebAPICRUD" expanded="True">
+              <Node name="Dependencies" expanded="True">
+                <Node name="FrameworkReferences" expanded="True" />
+                <Node name="PackageDependencies" expanded="True" />
+              </Node>
+              <Node name="Controllers" expanded="True">
+                <Node name="StudentAPIController.cs" selected="True" />
+              </Node>
+              <Node name="Models" expanded="True" />
+              <Node name="appsettings.json" expanded="True" />
+            </Node>
+          </Node>
+        </State>
+      </Pad>
+      <Pad Id="MonoDevelop.Debugger.WatchPad">
+        <State />
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+</Properties>
